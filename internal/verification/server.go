@@ -8,7 +8,7 @@ import (
 	"google.golang.org/grpc/status"
 )
 
-// Server is the verification domain boundary. Business handlers are intentionally unimplemented.
+// Server 是认证域边界。业务处理器有意暂不实现。
 type Server struct {
 	pb.UnimplementedVerificationServiceServer
 }
